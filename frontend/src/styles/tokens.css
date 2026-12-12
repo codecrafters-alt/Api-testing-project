@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root {
+  /* Colors (from DESIGN.md) */
+  --background: #020617; /* surface-background */
+  --surface: #0f172a;
+  --surface-variant: #32353c;
+  --surface-card: #0f172a;
+  --on-surface: #e1e2ec;
+  --on-surface-variant: #94a3b8;
+  --border-subtle: #1e293b;
+  --primary: #3b82f6; /* Reliability Blue */
+  --status-healthy: #10b981;
+  --status-degraded: #f59e0b;
+  --status-down: #f43f5e;
+
+  /* Spacing */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+
+  /* Radius */
+  --radius-sm: 2px;
+  --radius: 4px;
+
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;
+}
+
+[data-theme="high-contrast"] {
+  --background: #000000;
+  --surface: #050505;
+  --surface-variant: #151515;
+  --surface-card: #000000;
+  --on-surface: #ffffff;
+  --on-surface-variant: #e6e6e6;
+  --border-subtle: #ffffff;
+  --primary: #63a4ff;
+  --status-healthy: #00ff9a;
+  --status-degraded: #ffd400;
+  --status-down: #ff526d;
+}
+
+[data-density="compact"] {
+  --space-1: 5px;
+  --space-2: 10px;
+  --space-3: 16px;
+}
+
+[data-density="compact"] .content {
+  padding-top: 20px;
+  padding-bottom: 32px;
+}
+
+[data-density="compact"] .inventory-table th,
+[data-density="compact"] .inventory-table td,
+[data-density="compact"] .api-table th,
+[data-density="compact"] .api-table td,
+[data-density="compact"] .incidents-table th,
+[data-density="compact"] .incidents-table td,
+[data-density="compact"] .reports-table th,
+[data-density="compact"] .reports-table td {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+[data-density="compact"] .dashboard-panel,
+[data-density="compact"] .telemetry-metric,
+[data-density="compact"] .telemetry-chart-card {
+  padding: 10px;
+}
+

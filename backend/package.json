@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "test-api": "node test-api/server.js",
+    "test-api:stage7": "node test-api/validate-stage7.js",
+    "test-api:stage7:cleanup": "node test-api/cleanup-stage7.js",
+    "test-api:stage8": "node test-api/validate-stage8.js",
+    "test-api:stage9": "node test-api/validate-stage9.js",
+    "test-api:stage10": "node test-api/validate-stage10.js",
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.3",
+    "groq-sdk": "^1.6.0",
+    "helmet": "^8.3.0",
+    "ipaddr.js": "^2.5.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4",
+    "nodemailer": "^10.3.1",
+    "nodemon": "^3.1.14",
+    "pdfkit": "^0.21.0"
+  }
+}
